@@ -82,6 +82,19 @@ ul.clean{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px}
 .scen{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:14px}
 .scen>div{padding:7px 10px;border-bottom:1px solid var(--line)}.scen>div:nth-last-child(-n+2){border-bottom:none}.scen>.h{background:var(--bg);font-weight:600;color:var(--ink2)}
 .res{background:var(--bg);border-radius:10px;padding:10px 12px}
+#porte{position:fixed;inset:0;z-index:50;background:var(--bg);display:flex;align-items:center;justify-content:center;padding:16px;overflow:auto}
+#porte[hidden]{display:none}
+.porte-carte{max-width:440px;width:100%;gap:12px}
+.onglets{display:flex;gap:6px;background:var(--bg);padding:4px;border-radius:10px}
+.onglets button{flex:1;border:none;background:transparent;padding:8px;border-radius:8px;font:600 14px var(--f-body);color:var(--ink2);cursor:pointer}
+.onglets button.actif{background:var(--surface);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.12)}
+.porte-form{display:flex;flex-direction:column;gap:10px}
+.porte-form label{display:flex;flex-direction:column;gap:4px;font-size:14px}
+.porte-form label[hidden]{display:none}
+.porte-form .case{flex-direction:row;align-items:flex-start;gap:8px}
+.porte-form .case input{margin-top:3px}
+body.porte-ouverte{overflow:hidden}
+#moncompte button{font:inherit;padding:2px 8px}
 .cal{display:flex;flex-direction:column;gap:0}.cal div{display:grid;grid-template-columns:92px 1fr;gap:12px;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}.cal div:last-child{border-bottom:none}
 .confirm{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:14px;padding:10px;border-radius:8px;background:var(--loss-soft)}
 @media (max-width:560px){.mrow,.scale{grid-template-columns:110px 1fr 70px}.gloss{grid-template-columns:1fr}.gloss dt{margin-top:6px}}
@@ -89,7 +102,25 @@ ul.clean{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px}
 </style>
 
 <div class="wrap">
-  <header style="display:flex;flex-direction:column;gap:8px">
+  <div id="porte" hidden>
+  <div class="porte-carte card">
+    <span class="eyebrow">Carnet de trading · 10 grandes devises</span>
+    <h1 style="margin:0">Journal Forex G10</h1>
+    <p class="small">Chaque semaine : une analyse, des prévisions et des idées de trades sur les grandes devises. Créez votre accès pour noter vos propres trades et suivre vos résultats.</p>
+    <div class="onglets" role="tablist"><button type="button" data-mode="creer">Créer mon accès</button><button type="button" data-mode="entrer">J'ai déjà un accès</button></div>
+    <form id="f-porte" class="porte-form">
+      <label>Pseudo<input id="p-pseudo" required maxlength="30" autocomplete="username" placeholder="ex. Koffi"></label>
+      <label>Code secret (6 caractères minimum)<input id="p-code" type="password" required minlength="6" maxlength="72"></label>
+      <label id="l-code2">Confirmer le code secret<input id="p-code2" type="password" maxlength="72" autocomplete="new-password"></label>
+      <label id="l-ok" class="case"><input type="checkbox" id="p-ok"><span>J'accepte que Jaurès voie mes trades pour vérifier et améliorer la méthode. Ils ne sont jamais publiés.</span></label>
+      <button class="primary" type="submit" id="p-go">Créer mon accès</button>
+      <p id="p-msg" class="small" role="status"></p>
+    </form>
+    <p class="small">Choisissez un code que vous n'utilisez nulle part ailleurs. Code oublié : demandez à Jaurès de le réinitialiser. Ce n'est pas un conseil financier.</p>
+  </div>
+</div>
+<header style="display:flex;flex-direction:column;gap:8px">
+    <p id="moncompte" class="small" hidden></p>
     <span class="eyebrow">Carnet de trading · 10 grandes devises</span>
     <h1>Journal Forex G10</h1>
     <p class="lead">Ce journal suit des paris sur les devises : on achète une monnaie qu'on juge solide contre une monnaie qu'on juge fragile. Chaque semaine, une analyse propose des idées. Le journal note ce qui a été pris, ce que ça a donné, et si la méthode tient ses promesses.</p>
@@ -170,10 +201,9 @@ ul.clean{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px}
   </section>
 
   <section aria-labelledby="h-save">
-    <h2 id="h-save">Sauvegarder et contribuer</h2>
-    <p class="lead">Vos trades sont enregistrés uniquement dans ce navigateur, sur cet appareil : personne d'autre ne les voit. Si l'historique du navigateur est effacé, ils disparaissent. Téléchargez une sauvegarde après chaque modification importante, et gardez le fichier.</p>
-    <p class="lead"><b>Pour aider à améliorer la méthode</b>, envoyez ce même fichier à Jaurès, par WhatsApp ou par mail. Il contient seulement vos trades et le pseudo ci-dessous, aucune autre information. Les résultats de tous les participants servent à vérifier si les idées de la semaine marchent vraiment et à faire évoluer le modèle. Votre fichier n'est jamais publié.</p>
-    <label class="small" style="max-width:280px">Pseudo (facultatif)<input id="b-pseudo" maxlength="30" autocomplete="nickname" placeholder="ex. Koffi"></label>
+    <h2 id="h-save">Mes données</h2>
+    <p class="lead">Vos trades sont enregistrés en ligne dans votre compte : vous les retrouvez sur n'importe quel appareil avec votre pseudo et votre code secret. Jaurès peut les consulter pour vérifier si les idées de la semaine marchent vraiment et faire évoluer la méthode. Ils ne sont jamais publiés.</p>
+    <p class="lead">Vous pouvez aussi télécharger une copie de vos trades, par précaution, ou pour les ajouter à votre compte depuis un ancien fichier.</p>
     <div class="actions">
       <button class="primary" type="button" id="b-export">Télécharger une sauvegarde</button>
       <label class="small" style="flex-direction:row;align-items:center;gap:8px"><span>Restaurer une sauvegarde :</span><input type="file" id="b-import" accept=".json,application/json"></label>
@@ -199,6 +229,7 @@ ul.clean{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px}
   <p class="small">Étude personnelle, pas un conseil financier. Trader des devises peut faire perdre plus que prévu.</p>
 </div>
 
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
 <script src="donnees.js"></script>
 <script>
 const NOMS={USD:"dollar américain",EUR:"euro",GBP:"livre sterling",JPY:"yen japonais",CHF:"franc suisse",AUD:"dollar australien",NZD:"dollar néo-zélandais",CAD:"dollar canadien",NOK:"couronne norvégienne",SEK:"couronne suédoise"};
@@ -432,9 +463,21 @@ document.addEventListener("submit",async e=>{
     openForm=null; await save(id,patch)}
 });
 
-(function init(){
-  try{const raw=localStorage.getItem(KEY); if(raw){const p=JSON.parse(raw); store={trades:p.trades||{},deleted:p.deleted||{}}}}catch(_){}
-  if(!window.JOURNAL_DATA){const st=$("status");st.hidden=false;st.textContent="Le fichier donnees.js est introuvable : gardez-le dans le même dossier que cette page."}
+(async function init(){
+  const SUPA={"url": "https://lorolewqupsjcdjjuabq.supabase.co", "cle_publique": "sb_publishable_yBOqNmge1sIgUqyXG1vESQ_stmVibbd"};
+  const statut=t=>{const st=$("status");st.hidden=!t;st.textContent=t||""};
+  if(!window.supabase){statut("Connexion impossible au service en ligne : vérifiez votre connexion internet, puis rechargez la page.");return}
+  const sb=window.supabase.createClient(SUPA.url,SUPA.cle_publique,{auth:{persistSession:true,autoRefreshToken:true,storageKey:"journal-forex-auth"}});
+  const courriel=p=>slugify(p)+"@journal-forex.example.com";
+  let uid=null; const ATT=()=>"journal-forex-attente-"+uid;
+  const attente=()=>{try{return JSON.parse(localStorage.getItem(ATT())||"[]")}catch(_){return[]}};
+  const setAttente=a=>{try{localStorage.setItem(ATT(),JSON.stringify([...new Set(a)]))}catch(_){}};
+  window.EN_LIGNE={pousser:async id=>{
+    if(!uid) return;
+    const {error}=await sb.from("trades").upsert({user_id:uid,id,data:store.trades[id]||null,supprime:!!store.deleted[id],maj_le:new Date().toISOString()});
+    if(error){setAttente([...attente(),id]);statut("Enregistrement en ligne impossible pour l'instant : le trade est gardé sur cet appareil et sera envoyé à la prochaine visite.")}
+  }};
+  if(!window.JOURNAL_DATA) statut("Le fichier donnees.js est introuvable.");
   rebuild(); render();
   matchMedia("(prefers-color-scheme: dark)").addEventListener("change",render);
   addEventListener("resize",()=>{clearTimeout(window.__rz);window.__rz=setTimeout(renderBilan,150)});
@@ -455,9 +498,58 @@ document.addEventListener("submit",async e=>{
     }catch(_){$("save-msg").textContent="Ce fichier n'est pas une sauvegarde du journal."}
     e.target.value="";
   });
-  const PKEY="journal-forex-pseudo";
-  try{$("b-pseudo").value=localStorage.getItem(PKEY)||""}catch(_){}
-  $("b-pseudo").addEventListener("change",e=>{try{localStorage.setItem(PKEY,e.target.value.trim())}catch(_){}});
+  async function charger(user){
+    uid=user.id; KEY="journal-forex-cache-"+uid;
+    let {data:prof}=await sb.from("profils").select("pseudo").eq("id",uid).maybeSingle();
+    if(!prof){const ps=sessionStorage.getItem("journal-forex-pseudo-attente")||user.email.split("@")[0];
+      await sb.from("profils").insert({id:uid,pseudo:ps}); prof={pseudo:ps}}
+    window.MON_PSEUDO=prof.pseudo;
+    const {data:rows,error}=await sb.from("trades").select("id,data,supprime").eq("user_id",uid);
+    if(error){statut("Impossible de charger vos trades : rechargez la page dans un instant.");return}
+    store={trades:{},deleted:{}}; rows.forEach(r=>{if(r.supprime) store.deleted[r.id]=true; else if(r.data) store.trades[r.id]=r.data});
+    let msg="";
+    if(!rows.length){try{const old=JSON.parse(localStorage.getItem("journal-forex-g10")||"null");
+      if(old&&Object.keys(old.trades||{}).length){store={trades:old.trades||{},deleted:old.deleted||{}};
+        [...Object.keys(store.trades),...Object.keys(store.deleted)].forEach(id=>window.EN_LIGNE.pousser(id));
+        msg="Vos trades déjà notés sur cet appareil ont été ajoutés à votre compte."}}catch(_){}}
+    const att=attente(); setAttente([]); att.forEach(id=>window.EN_LIGNE.pousser(id));
+    persist(); statut(msg); sb.rpc("noter_visite");
+    $("moncompte").innerHTML=`Connecté : <b>${esc(prof.pseudo)}</b> · <button type="button" id="b-sortie">Se déconnecter</button>`; $("moncompte").hidden=false;
+    $("b-sortie").addEventListener("click",async()=>{await sb.auth.signOut();location.reload()});
+    $("porte").hidden=true; document.body.classList.remove("porte-ouverte");
+  }
+  let mode="creer";
+  const regler=m=>{mode=m; document.querySelectorAll("#porte [data-mode]").forEach(b=>b.classList.toggle("actif",b.dataset.mode===m));
+    $("l-code2").hidden=$("l-ok").hidden=m!=="creer"; $("p-go").textContent=m==="creer"?"Créer mon accès":"Entrer"; $("p-msg").textContent="";
+    $("p-code").autocomplete=m==="creer"?"new-password":"current-password"};
+  document.querySelectorAll("#porte [data-mode]").forEach(b=>b.addEventListener("click",()=>regler(b.dataset.mode)));
+  $("f-porte").addEventListener("submit",async e=>{
+    e.preventDefault(); const msg=$("p-msg"), go=$("p-go");
+    const pseudo=$("p-pseudo").value.trim().replace(/\s+/g," "), code=$("p-code").value;
+    if(slugify(pseudo).length<2){msg.textContent="Le pseudo doit contenir au moins 2 lettres ou chiffres.";return}
+    if(code.length<6){msg.textContent="Le code secret doit faire au moins 6 caractères.";return}
+    go.disabled=true; msg.textContent="Un instant…";
+    try{
+      if(mode==="creer"){
+        if(code!==$("p-code2").value){msg.textContent="Les deux codes ne sont pas identiques.";return}
+        if(!$("p-ok").checked){msg.textContent="Cochez la case pour accepter que Jaurès voie vos trades.";return}
+        sessionStorage.setItem("journal-forex-pseudo-attente",pseudo);
+        const {data,error}=await sb.auth.signUp({email:courriel(pseudo),password:code,options:{data:{pseudo}}});
+        if(error){msg.textContent=/already|registered|exists/i.test(error.message)?"Ce pseudo est déjà pris. Choisissez-en un autre, ou utilisez « J'ai déjà un accès ».":"Inscription impossible : "+error.message;return}
+        if(!data.session){msg.textContent="Compte créé, mais la connexion automatique a échoué : utilisez « J'ai déjà un accès ».";return}
+        const {error:e2}=await sb.from("profils").insert({id:data.user.id,pseudo});
+        if(e2&&!/duplicate/i.test(e2.message)){msg.textContent="Ce pseudo est déjà pris : choisissez-en un autre.";await sb.auth.signOut();return}
+        await charger(data.user);
+      }else{
+        const {data,error}=await sb.auth.signInWithPassword({email:courriel(pseudo),password:code});
+        if(error){msg.textContent="Pseudo ou code secret incorrect. Code oublié ? Demandez à Jaurès de le réinitialiser.";return}
+        await charger(data.user);
+      }
+    }finally{go.disabled=false}
+  });
+  regler("creer");
+  const {data:{session}}=await sb.auth.getSession();
+  if(session) await charger(session.user); else {$("porte").hidden=false; document.body.classList.add("porte-ouverte"); $("p-pseudo").focus()}
 })();
 </script>
 
