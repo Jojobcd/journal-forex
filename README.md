@@ -33,7 +33,7 @@ encore : discours des banques centrales, données publiées récemment, géopoli
   puis le vrai résultat et un verdict (juste, à moitié, faux). Le score montre si les prévisions sont fiables.
 - **La météo des devises** : les 10 monnaies classées de la plus solide à la plus fragile.
 - **Les idées de la semaine** : les paires à étudier, avec ce qui les déclencherait et ce qui les annulerait.
-- **Votre carnet de trades** : chacun note ses propres trades, enregistrés uniquement dans son navigateur.
+- **Votre carnet de trades** : chacun crée son accès (pseudo + code secret) et note ses propres trades, retrouvés sur n'importe quel appareil.
 
 ![Les prévisions de la semaine](apercu-previsions.png)
 
@@ -59,9 +59,9 @@ encore publiée à la date de chaque décision.
 
 ## Participer
 
-Le journal est ouvert à tous. Si vous notez vos trades, vous pouvez envoyer votre fichier de sauvegarde
-(bouton « Télécharger une sauvegarde ») à l'auteur : les résultats de tous les participants servent à vérifier si
-les idées marchent vraiment et à faire évoluer la méthode. Les fichiers reçus ne sont jamais publiés.
+Le journal est ouvert à tous sur simple création d'un accès. Chaque participant ne voit que ses propres trades ;
+l'auteur peut les consulter pour vérifier si les idées marchent vraiment et faire évoluer la méthode.
+Les trades et pseudos des participants ne sont jamais publiés.
 
 ## Le code
 
