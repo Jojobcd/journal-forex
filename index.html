@@ -211,7 +211,7 @@ const fmtR=r=>(r>0?"+":"")+r.toFixed(2).replace(".",",")+" R";
 const fmtP=x=>Math.round(x*100)+" %";
 const fdate=d=>{if(!d)return"—";const p=String(d).slice(0,10).split("-");return p.length===3?`${p[2]}/${p[1]}/${p[0]}`:d};
 const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
-const KEY="journal-forex-g10"; let store={trades:{},deleted:{}}; let db=null, canWrite=true, trades=[], analyse=null, confirmId=null, openForm=null;
+let KEY="journal-forex-g10"; let store={trades:{},deleted:{}}; let db=null, canWrite=true, trades=[], analyse=null, confirmId=null, openForm=null;
 
 function plain(t){
   const b=t.paire.slice(0,3), q=t.paire.slice(3,6);
@@ -383,6 +383,7 @@ function persist(){
   try{localStorage.setItem(KEY,JSON.stringify(store))}catch(e){const st=$("status");st.hidden=false;st.textContent="Ce navigateur refuse d'enregistrer les données. Les changements seront perdus à la fermeture : téléchargez une sauvegarde."}
   rebuild();render();
 }
+function pousser(id){if(window.EN_LIGNE) window.EN_LIGNE.pousser(id)}
 function rebuild(){
   const D=window.JOURNAL_DATA||{analyses:[],idees:[]}; const out={};
   (D.idees||[]).forEach(t=>{if(!store.deleted[t.id]) out[t.id]={...t}});
@@ -391,7 +392,7 @@ function rebuild(){
   const A=[...(D.analyses||[])].sort((a,b)=>String(b.date).localeCompare(String(a.date))); analyse=A[0]||null;
 }
 async function save(id,patch){
-  const cur=trades.find(t=>t.id===id)||{}; store.trades[id]={...cur,...patch}; persist();
+  const cur=trades.find(t=>t.id===id)||{}; store.trades[id]={...cur,...patch}; persist(); pousser(id);
 }
 function showErr(e){const s=$("status");s.hidden=false;
   s.textContent=e&&e.code==="quota_exceeded"?"Le journal est plein : supprimez d'anciens trades pour en ajouter.":e&&e.code==="invalid_argument"?"Ce compte peut lire le journal mais pas le modifier.":"L'enregistrement n'a pas abouti. Réessayez dans un instant.";
@@ -405,7 +406,7 @@ document.addEventListener("click",async e=>{
   if(b.dataset.ecarte){await save(b.dataset.ecarte,{statut:"ecarte",date_sortie:new Date().toISOString().slice(0,10)});return}
   if(b.dataset.del){confirmId=b.dataset.del;openForm=null;renderLists();return}
   if("delNo" in b.dataset){confirmId=null;renderLists();return}
-  if(b.dataset.delYes){const id=b.dataset.delYes;confirmId=null;store.deleted[id]=true; delete store.trades[id]; persist();}
+  if(b.dataset.delYes){const id=b.dataset.delYes;confirmId=null;store.deleted[id]=true; delete store.trades[id]; persist(); pousser(id);}
 });
 document.addEventListener("submit",async e=>{
   const f=e.target; e.preventDefault();
@@ -418,7 +419,7 @@ document.addEventListener("submit",async e=>{
       source:"perso",cree_le:new Date().toISOString(),date_entree:st==="ouvert"?today:null};
     const sm=suitModele(doc); if(sm!=null) doc.suit_modele=sm;
     $("a-submit").disabled=true;
-    const nid="perso-"+Date.now(); store.trades[nid]={...doc,id:nid}; persist(); f.reset(); msg.textContent="Trade ajouté."; $("a-submit").disabled=false;
+    const nid="perso-"+Date.now(); store.trades[nid]={...doc,id:nid}; persist(); pousser(nid); f.reset(); msg.textContent="Trade ajouté."; $("a-submit").disabled=false;
     return}
   const id=f.dataset.id;
   if(f.dataset.act==="ouvrir"){
@@ -437,25 +438,26 @@ document.addEventListener("submit",async e=>{
   rebuild(); render();
   matchMedia("(prefers-color-scheme: dark)").addEventListener("change",render);
   addEventListener("resize",()=>{clearTimeout(window.__rz);window.__rz=setTimeout(renderBilan,150)});
-  const PKEY="journal-forex-pseudo";
-  try{$("b-pseudo").value=localStorage.getItem(PKEY)||""}catch(_){}
-  $("b-pseudo").addEventListener("change",e=>{try{localStorage.setItem(PKEY,e.target.value.trim())}catch(_){}});
+  const slugify=p=>p.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
   $("b-export").addEventListener("click",()=>{
-    const pseudo=$("b-pseudo").value.trim().slice(0,30);
-    const slug=pseudo.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+    const pseudo=(window.MON_PSEUDO||($("b-pseudo")?$("b-pseudo").value:"")).trim().slice(0,30), slug=slugify(pseudo);
     const blob=new Blob([JSON.stringify({format:"journal-forex-g10",version:1,pseudo,exporte_le:new Date().toISOString(),trades:store.trades,deleted:store.deleted},null,1)],{type:"application/json"});
     const a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download="journal_forex_sauvegarde_"+(slug?slug+"_":"")+new Date().toISOString().slice(0,10)+".json";
     document.body.appendChild(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(a.href),2000);
-    $("save-msg").textContent="Sauvegarde téléchargée. Gardez-la, et envoyez-la à Jaurès si vous voulez contribuer.";
+    $("save-msg").textContent=window.EN_LIGNE?"Copie téléchargée.":"Sauvegarde téléchargée. Gardez-la, et envoyez-la à Jaurès si vous voulez contribuer.";
   });
   $("b-import").addEventListener("change",async e=>{
     const f=e.target.files[0]; if(!f) return;
     try{const p=JSON.parse(await f.text()); if(p.format!=="journal-forex-g10") throw 0;
       store={trades:{...store.trades,...(p.trades||{})},deleted:{...store.deleted,...(p.deleted||{})}}; persist();
+      [...Object.keys(p.trades||{}),...Object.keys(p.deleted||{})].forEach(pousser);
       $("save-msg").textContent="Sauvegarde restaurée : "+Object.keys(p.trades||{}).length+" trade(s) importé(s).";
     }catch(_){$("save-msg").textContent="Ce fichier n'est pas une sauvegarde du journal."}
     e.target.value="";
   });
+  const PKEY="journal-forex-pseudo";
+  try{$("b-pseudo").value=localStorage.getItem(PKEY)||""}catch(_){}
+  $("b-pseudo").addEventListener("change",e=>{try{localStorage.setItem(PKEY,e.target.value.trim())}catch(_){}});
 })();
 </script>
 
