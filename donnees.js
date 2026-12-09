@@ -3567,6 +3567,169 @@ window.JOURNAL_DATA = {
     }
    ],
    "id": "2026-12-06"
+  },
+  {
+   "date": "2026-12-09",
+   "titre": "Mise à jour du 9 décembre 2026",
+   "en_bref": "Trois banques centrales ont monté leurs taux cette semaine (États-Unis, Canada, Nouvelle-Zélande) et l'Australie a attendu. Le dollar américain repasse en tête, le franc suisse reste le plus faible. Les deux idées restent valables : USDCHF se renforce (écart 6,6), GBPNOK reste juste au-dessus du seuil (3,7). Demain : banque suisse et inflation américaine.",
+   "resume": [
+    "Fait : la Fed monte ses taux de 0,25 point, à 4,00-4,25 %, à l'unanimité. Ses membres prévoient encore deux hausses en 2027. Le dollar a d'abord monté, puis a rendu une partie de ses gains.",
+    "Fait : la Banque du Canada monte son taux à 2,75 %, mais retire sa promesse d'autres hausses. Le dollar canadien a baissé.",
+    "Fait : la banque de Nouvelle-Zélande monte son taux à 3 % et en annonce d'autres, jusqu'à environ 3,5 % en 2027. Le dollar néo-zélandais a peu monté.",
+    "Fait : la banque d'Australie garde son taux à 4,85 %. Sa gouverneure n'exclut pas une nouvelle hausse, mais le dollar australien a continué de baisser.",
+    "Mes prévisions de la semaine : 3 à moitié justes (Australie, Nouvelle-Zélande, Canada) et 1 fausse (Fed). J'ai sous-estimé la fermeté de la Fed, et oublié le cas « hausse puis pause » pour le Canada. Deux leçons ajoutées.",
+    "Le modèle intègre les trois hausses. USDCHF passe à un écart de 6,6 points (4,9 le 6 décembre). GBPNOK passe à 3,7. USDNOK (4,1) serait possible, mais il reprend les mêmes devises que les deux idées : pas de troisième idée.",
+    "Ancien modèle, pour comparaison : USDCHF à 7,4, GBPNOK à 3,0. Les deux modèles restent d'accord.",
+    "Demain 10 décembre : banque suisse à 08h30 (statu quo attendu) et inflation américaine à 13h30 (+0,2 % attendu hors énergie et alimentation). Les deux comptent pour USDCHF."
+   ],
+   "confiance": "moyen",
+   "classement": [
+    {
+     "devise": "USD",
+     "score": 2.1,
+     "modele": 1.74,
+     "pourquoi": "La Fed a monté ses taux à 4,00-4,25 % et prévoit encore deux hausses en 2027 : le dollar repasse en tête du classement."
+    },
+    {
+     "devise": "GBP",
+     "score": 1.8,
+     "modele": 1.41,
+     "pourquoi": "Taux à 4 %, chômage en baisse et ventes au détail solides : la livre est la plus forte du classement."
+    },
+    {
+     "devise": "JPY",
+     "score": 1.5,
+     "modele": 1.03,
+     "pourquoi": "Une hausse de taux le 18 décembre est très attendue, et le Japon peut intervenir à tout moment depuis que le dollar a dépassé 160 yens."
+    },
+    {
+     "devise": "CAD",
+     "score": 1.0,
+     "modele": 1.32,
+     "pourquoi": "La Banque du Canada a monté son taux à 2,75 %, mais a laissé entendre qu'elle allait s'arrêter là : le dollar canadien a baissé."
+    },
+    {
+     "devise": "NZD",
+     "score": 0.7,
+     "modele": 0.32,
+     "pourquoi": "La banque de Nouvelle-Zélande a monté son taux à 3 % et en annonce d'autres : le dollar néo-zélandais remonte au classement. Le chômage reste élevé."
+    },
+    {
+     "devise": "SEK",
+     "score": 0.6,
+     "modele": 1.84,
+     "pourquoi": "Le modèle la voit nettement plus forte à cause d'un chiffre du chômage trompeur (comparé à un pic isolé de mars) : corrigée au maximum. Elle reste incertaine."
+    },
+    {
+     "devise": "EUR",
+     "score": -0.1,
+     "modele": -0.15,
+     "pourquoi": "L'inflation ralentit plus que prévu (3,7 %) : la hausse de la BCE du 17 décembre devient moins certaine."
+    },
+    {
+     "devise": "AUD",
+     "score": -1.4,
+     "modele": -1.16,
+     "pourquoi": "Taux gardé à 4,85 %, mais la croissance déçoit et le dollar australien continue de baisser."
+    },
+    {
+     "devise": "NOK",
+     "score": -1.9,
+     "modele": -1.93,
+     "pourquoi": "Le pétrole recule et le chômage norvégien monte : la couronne norvégienne passe dans le bas du classement."
+    },
+    {
+     "devise": "CHF",
+     "score": -4.4,
+     "modele": -4.43,
+     "pourquoi": "Taux à 0 %, inflation en baisse (1,4 %) et franc au plus bas depuis 21 mois face au dollar : le plus faible du classement. Décision de la banque suisse le 10 décembre."
+    }
+   ],
+   "calendrier": [
+    {
+     "date": "10 déc. 08h30",
+     "evenement": "Banque nationale suisse : statu quo attendu",
+     "devises": "CHF"
+    },
+    {
+     "date": "10 déc. 13h30",
+     "evenement": "Inflation américaine de novembre",
+     "devises": "USD"
+    },
+    {
+     "date": "17 déc.",
+     "evenement": "BCE, Banque d'Angleterre et banque de Norvège",
+     "devises": "EUR, GBP, NOK"
+    },
+    {
+     "date": "18 déc.",
+     "evenement": "Banque du Japon : hausse attendue",
+     "devises": "JPY"
+    },
+    {
+     "date": "En continu",
+     "evenement": "Intervention possible du Japon au-dessus de 160 yens, détroit d'Ormuz",
+     "devises": "JPY, NOK, CAD"
+    }
+   ],
+   "sources": [
+    {
+     "titre": "CBS News : la Fed monte ses taux d'un quart de point",
+     "url": "https://cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026",
+     "date": "09/12/2026"
+    },
+    {
+     "titre": "Yahoo Finance : hausse unanime, rendements en recul",
+     "url": "https://finance.yahoo.com/economy/policy/articles/instant-view-fed-unanimously-raises-191427709.html",
+     "date": "09/12/2026"
+    },
+    {
+     "titre": "TalkMarkets : la Fed penche vers la fermeté",
+     "url": "https://talkmarkets.com/article/fed-leans-hawkishly-as-it-delivers-higher-rates",
+     "date": "09/12/2026"
+    },
+    {
+     "titre": "Banque du Canada : communiqué du 9 décembre",
+     "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+     "date": "09/12/2026"
+    },
+    {
+     "titre": "Babypips : la Banque du Canada retire sa promesse de hausses",
+     "url": "https://www.babypips.com/news/headline-bank-canada-rate-decision-december-2026-hike-2-75-drops-hint",
+     "date": "09/12/2026"
+    },
+    {
+     "titre": "FinScans : le dollar canadien recule",
+     "url": "https://finscans.com/news/2026/12/09/canadian-dollar-slips-to-14293-as-boc-drops-future-rate",
+     "date": "09/12/2026"
+    },
+    {
+     "titre": "Banque de Nouvelle-Zélande : taux à 3 %",
+     "url": "https://www.rbnz.govt.nz/news-and-events/news/2026/12/ocr-increased-by-25-basis-points-to-3-percent",
+     "date": "09/12/2026"
+    },
+    {
+     "titre": "Banque d'Australie : communiqué du 8 décembre",
+     "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
+     "date": "08/12/2026"
+    },
+    {
+     "titre": "Babypips : la gouverneure australienne n'exclut pas une hausse",
+     "url": "https://www.babypips.com/news/headline-rba-held-rates-485-bullock-tightening-hopes-alive-2026-12-08",
+     "date": "08/12/2026"
+    },
+    {
+     "titre": "swissinfo : la banque suisse pourrait finir l'année sur un ton plus ferme",
+     "url": "https://www.swissinfo.ch/eng/swiss-national-bank-is-set-to-end-2026-on-more-hawkish-footing/92512652",
+     "date": "12/2026"
+    },
+    {
+     "titre": "Admiral Markets : avant l'inflation américaine du 10 décembre",
+     "url": "https://admiralmarkets.com/education/articles/fundamental-analysys/us-cpi-preview-10-december-2026",
+     "date": "12/2026"
+    }
+   ],
+   "id": "2026-12-09"
   }
  ],
  "idees": [
@@ -4038,9 +4201,10 @@ window.JOURNAL_DATA = {
    "analyse_id": "2026-12-06",
    "paire": "GBPNOK",
    "ecart": 3.89,
-   "statut": "idee",
+   "statut": "ecarte",
    "source": "analyse",
    "suit_modele": true,
+   "date_sortie": "2026-12-09",
    "id": "2026-12-06-GBPNOK"
   },
   {
@@ -4055,10 +4219,45 @@ window.JOURNAL_DATA = {
    "analyse_id": "2026-12-06",
    "paire": "USDCHF",
    "ecart": 4.85,
+   "statut": "ecarte",
+   "source": "analyse",
+   "suit_modele": true,
+   "date_sortie": "2026-12-09",
+   "id": "2026-12-06-USDCHF"
+  },
+  {
+   "sens": "ACHAT",
+   "forte": "GBP",
+   "faible": "NOK",
+   "confiance": "moyenne",
+   "these": "La livre reste parmi les plus fortes (taux à 4 %, chômage en baisse). La couronne norvégienne recule avec le pétrole et la hausse du chômage. C'est une des paires les plus fiables du backtest.",
+   "catalyseurs": "Banque d'Angleterre et banque de Norvège le 17 décembre, prix du pétrole.",
+   "invalidation": "Une forte remontée du pétrole (escalade avec l'Iran), ou une Banque d'Angleterre qui écarte toute nouvelle hausse. Sortir si l'écart passe sous 2 points.",
+   "cree_le": "2026-12-09T21:45:00Z",
+   "analyse_id": "2026-12-09",
+   "paire": "GBPNOK",
+   "ecart": 3.74,
    "statut": "idee",
    "source": "analyse",
    "suit_modele": true,
-   "id": "2026-12-06-USDCHF"
+   "id": "2026-12-09-GBPNOK"
+  },
+  {
+   "sens": "ACHAT",
+   "forte": "USD",
+   "faible": "CHF",
+   "confiance": "moyenne",
+   "these": "Le dollar repasse en tête : la Fed a monté ses taux et en prévoit encore deux en 2027. Le franc reste le plus faible : taux à 0 % et inflation en baisse. Les deux modèles sont d'accord.",
+   "catalyseurs": "Banque suisse le 10 décembre à 08h30, inflation américaine le 10 décembre à 13h30 (GMT).",
+   "invalidation": "Une banque suisse qui monte ses taux ou durcit nettement le ton, une inflation américaine nettement plus faible (+0,1 % ou moins), ou une panique sur les marchés qui ferait remonter le franc. Sortir si l'écart passe sous 2 points.",
+   "cree_le": "2026-12-09T21:45:00Z",
+   "analyse_id": "2026-12-09",
+   "paire": "USDCHF",
+   "ecart": 6.57,
+   "statut": "idee",
+   "source": "analyse",
+   "suit_modele": true,
+   "id": "2026-12-09-USDCHF"
   }
  ],
  "previsions": [
@@ -4236,8 +4435,8 @@ window.JOURNAL_DATA = {
   {
    "semaine": "2026-12-07",
    "titre": "Semaine du 7 au 11 décembre 2026",
-   "mis_a_jour": "2026-12-06",
-   "note": "Semaine très chargée : cinq banques centrales et l'inflation américaine. Avis écrits le 6 décembre, avant toutes ces annonces. Heures d'Abidjan (GMT).",
+   "mis_a_jour": "2026-12-09",
+   "note": "Semaine très chargée : cinq banques centrales et l'inflation américaine. Avis écrits le 6 décembre, avant toutes ces annonces ; résultats ajoutés le 9 décembre au soir. Les avis sur la banque suisse et l'inflation américaine ont été complétés le 9 décembre, avant leur publication. Heures d'Abidjan (GMT).",
    "annonces": [
     {
      "date": "8 déc.",
@@ -4268,7 +4467,10 @@ window.JOURNAL_DATA = {
        "effet": "Le dollar australien baisse."
       }
      ],
-     "pour_toi": "Aucune idée en cours sur le dollar australien."
+     "pour_toi": "Aucune idée en cours sur le dollar australien.",
+     "resultat": "Statu quo à 4,85 %, à l'unanimité. La gouverneure dit ne pas être sûre que ce taux suffise à faire baisser l'inflation (4,9 % en octobre) : une hausse reste possible. Le dollar australien a continué de baisser (quatrième jour de suite, plus bas depuis un an selon une seule source).",
+     "verdict": "moitie",
+     "explication": "Le statu quo était juste. Mais le message a été plus ferme que prévu (l'inflation présentée comme le danger), et le dollar australien a quand même baissé, alors que mon tableau disait « monte un peu » dans ce cas. La croissance faible a pesé plus que le ton de la banque."
     },
     {
      "date": "9 déc.",
@@ -4295,7 +4497,10 @@ window.JOURNAL_DATA = {
        "effet": "Forte baisse du dollar néo-zélandais, comme en octobre."
       }
      ],
-     "pour_toi": "Aucune idée en cours sur le dollar néo-zélandais."
+     "pour_toi": "Aucune idée en cours sur le dollar néo-zélandais.",
+     "resultat": "Hausse à 3,00 %, décidée d'un commun accord (pas de vote serré). La banque annonce que d'autres hausses seront probablement nécessaires, jusqu'à environ 3,5 % en 2027. Le dollar néo-zélandais a gagné environ 0,4 %, puis une partie de ce gain s'est effacée.",
+     "verdict": "moitie",
+     "explication": "La hausse était juste, et le dollar néo-zélandais a un peu monté comme prévu dans le cas « d'autres hausses annoncées ». Mais j'avais annoncé un vote serré : la décision a été unanime, et la hausse de la devise a été faible et courte."
     },
     {
      "date": "9 déc.",
@@ -4322,7 +4527,10 @@ window.JOURNAL_DATA = {
        "effet": "Nette baisse du dollar canadien."
       }
      ],
-     "pour_toi": "Aucune idée en cours sur le dollar canadien."
+     "pour_toi": "Aucune idée en cours sur le dollar canadien.",
+     "resultat": "Hausse à 2,75 %. Mais la banque a retiré la phrase qui annonçait d'autres hausses : le taux est désormais « au milieu de la zone neutre ». Le dollar canadien a baissé (le dollar américain est passé d'environ 1,4226 à 1,4302 dollar canadien).",
+     "verdict": "moitie",
+     "explication": "La hausse sans promesse pour la suite était juste. La réaction est fausse : j'avais prévu « peu de réaction », le dollar canadien a baissé. Retirer une promesse de hausses, c'est un signal de pause, et ma leçon 5 dit déjà qu'une hausse suivie d'un signal de pause fait baisser la devise. Ce cas manquait dans le tableau."
     },
     {
      "date": "9 déc.",
@@ -4353,18 +4561,21 @@ window.JOURNAL_DATA = {
        "effet": "Forte baisse du dollar."
       }
      ],
-     "pour_toi": "C'est le rendez-vous clé de l'idée USDCHF. Ne pas ajouter de position juste avant 19h00."
+     "pour_toi": "C'est le rendez-vous clé de l'idée USDCHF. Ne pas ajouter de position juste avant 19h00.",
+     "resultat": "Hausse de 0,25 point à 4,00-4,25 %, à l'unanimité (12 voix contre 0). Les membres prévoient encore deux hausses en 2027, presque la moitié en voit trois. Le président de la Fed juge l'inflation « encore trop élevée ». Le dollar a d'abord monté, puis a rendu une partie de ses gains.",
+     "verdict": "faux",
+     "explication": "J'avais prévu un message partagé, voire une pause, à cause de l'emploi négatif de novembre. La Fed a au contraire clairement annoncé d'autres hausses : elle a regardé l'inflation, pas l'emploi. C'est la troisième fois que je sous-estime la fermeté d'une banque centrale quand l'inflation est élevée (leçon 2)."
     },
     {
      "date": "10 déc.",
      "heure": "08h30",
      "evenement": "Banque nationale suisse",
      "devises": "CHF",
-     "attendu": "statu quo à 0 % (deux sources)",
+     "attendu": "statu quo à 0 % (la plupart des économistes ; UBS n'exclut pas une hausse, quelques prévisionnistes suisses en attendent une)",
      "precedent": "statu quo à 0 % en septembre",
-     "avis": "Inflation à 1,4 % et en baisse, franc au plus bas depuis 21 mois face au dollar : la banque suisse n'a aucune raison de bouger. Elle pourrait même se réjouir d'un franc plus faible.",
+     "avis": "Inflation à 1,4 % et en baisse, franc au plus bas depuis 21 mois face au dollar : la banque suisse n'a aucune raison de bouger. Elle pourrait même se réjouir d'un franc plus faible. Complément du 9 décembre : la banque pourrait relever ses prévisions d'inflation, et quelques économistes attendent un ton plus ferme. Le risque d'une surprise vers le haut a un peu augmenté.",
      "prevision": "Statu quo et message calme.",
-     "probabilite": 80,
+     "probabilite": 75,
      "confiance": "moyenne",
      "scenarios": [
       {
@@ -4391,8 +4602,8 @@ window.JOURNAL_DATA = {
      "heure": "13h30",
      "evenement": "Inflation américaine de novembre",
      "devises": "USD",
-     "attendu": "+0,2 % sur le mois hors énergie et alimentation (marché Kalshi et estimation de la Fed de Cleveland) ; le chiffre total est incertain selon les sources",
-     "avis": "La Fed aura déjà décidé la veille : ce chiffre comptera pour la suite, en 2027. Un 0,3 % serait une surprise à la hausse (leçon 7).",
+     "attendu": "+0,2 % sur le mois hors énergie et alimentation (relevé des prévisions au 7 décembre, Deutsche Bank +0,22 %, Goldman Sachs +0,16 %) ; chiffre total autour de 0 % grâce à l'essence moins chère",
+     "avis": "La Fed aura déjà décidé la veille : ce chiffre comptera pour la suite, en 2027. Un 0,3 % serait une surprise à la hausse (leçon 7). Complément du 9 décembre : la Fed vient d'annoncer d'autres hausses en 2027. Un chiffre à +0,3 % les confirmerait ; un chiffre à +0,1 % les remettrait en question.",
      "prevision": "+0,2 % hors énergie et alimentation, conforme.",
      "probabilite": 55,
      "confiance": "faible",
