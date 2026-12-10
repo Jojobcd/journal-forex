@@ -4435,7 +4435,7 @@ window.JOURNAL_DATA = {
   {
    "semaine": "2026-12-07",
    "titre": "Semaine du 7 au 11 décembre 2026",
-   "mis_a_jour": "2026-12-09",
+   "mis_a_jour": "2026-12-10",
    "note": "Semaine très chargée : cinq banques centrales et l'inflation américaine. Avis écrits le 6 décembre, avant toutes ces annonces ; résultats ajoutés le 9 décembre au soir. Les avis sur la banque suisse et l'inflation américaine ont été complétés le 9 décembre, avant leur publication. Heures d'Abidjan (GMT).",
    "annonces": [
     {
@@ -4595,7 +4595,8 @@ window.JOURNAL_DATA = {
        "effet": "Le franc baisse. Bon pour USDCHF."
       }
      ],
-     "pour_toi": "Deuxième test de l'idée USDCHF cette semaine."
+     "pour_toi": "Deuxième test de l'idée USDCHF cette semaine.",
+     "resultat": "Statu quo à 0 %. La banque relève un peu ses prévisions d'inflation (0,9 % en 2027 et 2028) et répète qu'elle est prête à agir, y compris en intervenant sur le marché des changes. Avant l'annonce, le franc remontait un peu (USDCHF vers 0,853). Réaction après l'annonce : à confirmer, verdict ajouté ce soir."
     },
     {
      "date": "10 déc.",
