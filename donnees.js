@@ -3730,6 +3730,194 @@ window.JOURNAL_DATA = {
     }
    ],
    "id": "2026-12-09"
+  },
+  {
+   "date": "2026-12-14",
+   "titre": "Semaine du 14 décembre 2026",
+   "en_bref": "Le dollar reste le plus fort et le franc suisse le plus faible. Les deux idées restent valables : USDCHF (écart 6,6) et GBPNOK (3,6). Semaine décisive pour GBPNOK : Banque d'Angleterre et banque de Norvège le 17 décembre. Prévisions de la semaine passée : 3 sur 6.",
+   "resume": [
+    "Fait : l'inflation américaine de novembre est conforme : +0,2 % hors énergie et alimentation, -0,1 % au total grâce à l'essence. Le dollar a fini la semaine au plus haut depuis 21 mois.",
+    "Fait : la banque suisse garde son taux à 0 % le 10 décembre. Le franc a encore baissé (USDCHF +0,5 %), l'écart de taux avec les États-Unis s'étant creusé.",
+    "Fait : l'économie britannique n'a pas progressé en octobre (croissance nulle). Les marchés voient quand même une hausse de la Banque d'Angleterre le 17 décembre à environ 86 à 90 %.",
+    "Fait : le pétrole Brent a perdu environ 7,5 % sur la semaine, vers 85 dollars, après le changement de gouvernement en Israël. En Norvège, l'inflation de fond (3,0 %) est un peu plus haute que prévu.",
+    "Fait : en Suède, l'inflation monte à 1,9 %, mais sans l'énergie elle reste à 0,2 %. Le chômage suédois reste mal lu par le modèle : corrigé au maximum, comme la semaine dernière.",
+    "Bilan de mes prévisions de la semaine passée : 3 sur 6 (une juste, quatre à moitié, une fausse). La fausse : la Fed, plus ferme que je ne l'avais prévu.",
+    "Ancien modèle, pour comparaison : USDCHF à 7,4 (nouveau : 6,6), GBPNOK à 2,9 (nouveau : 3,6). Pour GBPNOK, l'ancien modèle est juste sous le seuil de 3 : confiance moyenne seulement.",
+    "Attention : les spéculateurs n'ont jamais été aussi acheteurs de dollars depuis 16 mois. Le dollar peut reculer brutalement sur une mauvaise nouvelle, ce qui toucherait USDCHF. L'indice de peur VIX reste à un niveau moyen."
+   ],
+   "confiance": "moyen",
+   "classement": [
+    {
+     "devise": "USD",
+     "score": 2.2,
+     "modele": 1.74,
+     "pourquoi": "La Fed a monté ses taux et en prévoit deux de plus en 2027 ; l'inflation de fond est conforme. Le dollar est au plus haut depuis 21 mois."
+    },
+    {
+     "devise": "GBP",
+     "score": 1.7,
+     "modele": 1.41,
+     "pourquoi": "Taux à 4 % et hausse probable le 17 décembre, mais croissance nulle en octobre : la livre reste forte au classement, sans plus."
+    },
+    {
+     "devise": "JPY",
+     "score": 1.6,
+     "modele": 1.03,
+     "pourquoi": "Hausse de la Banque du Japon attendue le 18 décembre par tous les économistes, et risque d'intervention au-dessus de 161 yens."
+    },
+    {
+     "devise": "CAD",
+     "score": 1.0,
+     "modele": 1.32,
+     "pourquoi": "Hausse à 2,75 % puis pause annoncée, et pétrole en baisse : le dollar canadien recule."
+    },
+    {
+     "devise": "NZD",
+     "score": 0.8,
+     "modele": 0.32,
+     "pourquoi": "Taux monté à 3 % avec d'autres hausses annoncées. Le chômage reste élevé."
+    },
+    {
+     "devise": "SEK",
+     "score": 0.6,
+     "modele": 1.84,
+     "pourquoi": "Le modèle la voit plus forte à cause d'un chiffre du chômage trompeur : corrigée au maximum. Inflation sans l'énergie très faible."
+    },
+    {
+     "devise": "EUR",
+     "score": -0.1,
+     "modele": -0.15,
+     "pourquoi": "La hausse de la BCE du 17 décembre est attendue, mais l'inflation ralentit et l'euro recule depuis huit semaines."
+    },
+    {
+     "devise": "AUD",
+     "score": -1.3,
+     "modele": -1.16,
+     "pourquoi": "Taux gardé à 4,85 %, croissance décevante et chômage à 4,9 % : le dollar australien reste faible."
+    },
+    {
+     "devise": "NOK",
+     "score": -2.0,
+     "modele": -1.93,
+     "pourquoi": "Le pétrole a perdu environ 7,5 % sur la semaine : la couronne norvégienne reste dans le bas du classement."
+    },
+    {
+     "devise": "CHF",
+     "score": -4.4,
+     "modele": -4.43,
+     "pourquoi": "Taux à 0 %, inflation basse et banque suisse sans intention de bouger : le plus faible du classement."
+    }
+   ],
+   "calendrier": [
+    {
+     "date": "14 déc. 13h30",
+     "evenement": "Inflation canadienne de novembre",
+     "devises": "CAD"
+    },
+    {
+     "date": "15 déc. 07h00",
+     "evenement": "Emploi britannique",
+     "devises": "GBP"
+    },
+    {
+     "date": "16 déc. 07h00",
+     "evenement": "Inflation britannique de novembre",
+     "devises": "GBP"
+    },
+    {
+     "date": "16 déc. 08h30",
+     "evenement": "Banque de Suède : statu quo attendu",
+     "devises": "SEK"
+    },
+    {
+     "date": "16 déc. 13h30",
+     "evenement": "Ventes au détail américaines",
+     "devises": "USD"
+    },
+    {
+     "date": "17 déc. 00h30",
+     "evenement": "Emploi australien",
+     "devises": "AUD"
+    },
+    {
+     "date": "17 déc. 09h00",
+     "evenement": "Banque de Norvège : statu quo attendu",
+     "devises": "NOK"
+    },
+    {
+     "date": "17 déc. 12h00",
+     "evenement": "Banque d'Angleterre : hausse attendue à 4,25 %",
+     "devises": "GBP"
+    },
+    {
+     "date": "17 déc. 13h15",
+     "evenement": "BCE : hausse attendue à 2,75 %, conférence à 13h45",
+     "devises": "EUR"
+    },
+    {
+     "date": "18 déc.",
+     "evenement": "Banque du Japon : hausse attendue à 1,50 %",
+     "devises": "JPY"
+    },
+    {
+     "date": "En continu",
+     "evenement": "Intervention possible du Japon au-dessus de 160 yens, détroit d'Ormuz",
+     "devises": "JPY, NOK, CAD"
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Babypips : inflation américaine de novembre",
+     "url": "https://www.babypips.com/news/headline-us-cpi-november-2026-fell-0-1-percent-core-rises",
+     "date": "10/12/2026"
+    },
+    {
+     "titre": "Babypips : la banque suisse garde son taux à 0 %",
+     "url": "https://www.babypips.com/news/headline-snb-rate-decision-december-2026-hold-0-percent-watchful-inflation",
+     "date": "10/12/2026"
+    },
+    {
+     "titre": "Finwire : la banque suisse et le franc",
+     "url": "https://finwire.io/news/forex-news/swiss-national-bank-held-rate-at-0-in-dec-2026",
+     "date": "10/12/2026"
+    },
+    {
+     "titre": "Euronews : croissance britannique nulle en octobre",
+     "url": "https://euronews.com/2026/12/11/uk-economy-fails-to-grow-as-car-sales-fall-back-and-bank-of-england-weighs-another-rate-hi",
+     "date": "11/12/2026"
+    },
+    {
+     "titre": "Pound Sterling Live : inflation norvégienne",
+     "url": "https://www.poundsterlinglive.com/news/24022-pound-to-krone-norway-core-inflation-norges-bank",
+     "date": "12/2026"
+    },
+    {
+     "titre": "The Star : inflation suédoise",
+     "url": "https://www.thestar.com.my/business/business-news/2026/12/08/swedishinflation-rise-backs-riksbank-outlook",
+     "date": "08/12/2026"
+    },
+    {
+     "titre": "InvestingLive : les 70 économistes attendent une hausse au Japon",
+     "url": "https://investinglive.com/central-banks/all-70-economists-expect-a-boj-hike-this-month-but-dovish-board-picks-could-slow-2027",
+     "date": "12/2026"
+    },
+    {
+     "titre": "MUFG : avant la BCE",
+     "url": "https://www.mufgresearch.com/macro/european-macro-11-december-2026/",
+     "date": "11/12/2026"
+    },
+    {
+     "titre": "Open Outcry : bilan de la semaine (pétrole, dollar)",
+     "url": "https://openoutcrytrade.substack.com/p/weekly-market-wrap-up-and-look-ahead-1a6",
+     "date": "12/2026"
+    },
+    {
+     "titre": "InvestingLive : la semaine à venir",
+     "url": "https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/",
+     "date": "12/2026"
+    }
+   ],
+   "id": "2026-12-14"
   }
  ],
  "idees": [
@@ -4237,9 +4425,10 @@ window.JOURNAL_DATA = {
    "analyse_id": "2026-12-09",
    "paire": "GBPNOK",
    "ecart": 3.74,
-   "statut": "idee",
+   "statut": "ecarte",
    "source": "analyse",
    "suit_modele": true,
+   "date_sortie": "2026-12-14",
    "id": "2026-12-09-GBPNOK"
   },
   {
@@ -4254,10 +4443,45 @@ window.JOURNAL_DATA = {
    "analyse_id": "2026-12-09",
    "paire": "USDCHF",
    "ecart": 6.57,
+   "statut": "ecarte",
+   "source": "analyse",
+   "suit_modele": true,
+   "date_sortie": "2026-12-14",
+   "id": "2026-12-09-USDCHF"
+  },
+  {
+   "sens": "ACHAT",
+   "forte": "GBP",
+   "faible": "NOK",
+   "confiance": "moyenne",
+   "these": "La livre reste parmi les plus fortes et une hausse de la Banque d'Angleterre est probable. La couronne norvégienne recule avec le pétrole. Une des paires les plus fiables du backtest ; l'ancien modèle la met juste sous le seuil (2,9).",
+   "catalyseurs": "Inflation britannique le 16 décembre, banque de Norvège et Banque d'Angleterre le 17 décembre, prix du pétrole.",
+   "invalidation": "Une Banque d'Angleterre qui ne monte pas ses taux ou annonce une pause, une banque de Norvège plus ferme que prévu, ou une forte remontée du pétrole. Sortir si l'écart passe sous 2 points.",
+   "cree_le": "2026-12-14T09:00:00Z",
+   "analyse_id": "2026-12-14",
+   "paire": "GBPNOK",
+   "ecart": 3.64,
    "statut": "idee",
    "source": "analyse",
    "suit_modele": true,
-   "id": "2026-12-09-USDCHF"
+   "id": "2026-12-14-GBPNOK"
+  },
+  {
+   "sens": "ACHAT",
+   "forte": "USD",
+   "faible": "CHF",
+   "confiance": "moyenne",
+   "these": "Le dollar reste le plus fort : la Fed a monté ses taux et en prévoit deux de plus en 2027. Le franc reste le plus faible : taux à 0 % et banque suisse sans intention de bouger. Les deux modèles sont d'accord.",
+   "catalyseurs": "Ventes au détail américaines le 16 décembre ; plus largement, l'écart de taux entre les deux pays qui se creuse.",
+   "invalidation": "Un recul brutal du dollar (les spéculateurs sont déjà très acheteurs), une panique sur les marchés qui ferait remonter le franc, ou une banque suisse qui change de ton. Sortir si l'écart passe sous 2 points.",
+   "cree_le": "2026-12-14T09:00:00Z",
+   "analyse_id": "2026-12-14",
+   "paire": "USDCHF",
+   "ecart": 6.57,
+   "statut": "idee",
+   "source": "analyse",
+   "suit_modele": true,
+   "id": "2026-12-14-USDCHF"
   }
  ],
  "previsions": [
@@ -4435,8 +4659,8 @@ window.JOURNAL_DATA = {
   {
    "semaine": "2026-12-07",
    "titre": "Semaine du 7 au 11 décembre 2026",
-   "mis_a_jour": "2026-12-10",
-   "note": "Semaine très chargée : cinq banques centrales et l'inflation américaine. Avis écrits le 6 décembre, avant toutes ces annonces ; résultats ajoutés le 9 décembre au soir. Les avis sur la banque suisse et l'inflation américaine ont été complétés le 9 décembre, avant leur publication. Heures d'Abidjan (GMT).",
+   "mis_a_jour": "2026-12-14",
+   "note": "Semaine très chargée : cinq banques centrales et l'inflation américaine. Avis écrits le 6 décembre, avant toutes ces annonces, complétés le 9 pour la banque suisse et l'inflation américaine. Score de la semaine : 3 sur 6. Heures d'Abidjan (GMT).",
    "annonces": [
     {
      "date": "8 déc.",
@@ -4596,7 +4820,9 @@ window.JOURNAL_DATA = {
       }
      ],
      "pour_toi": "Deuxième test de l'idée USDCHF cette semaine.",
-     "resultat": "Statu quo à 0 %. La banque relève un peu ses prévisions d'inflation (0,9 % en 2027 et 2028) et répète qu'elle est prête à agir, y compris en intervenant sur le marché des changes. Avant l'annonce, le franc remontait un peu (USDCHF vers 0,853). Réaction après l'annonce : à confirmer, verdict ajouté ce soir."
+     "resultat": "Statu quo à 0 %. La banque se dit un peu plus attentive à l'inflation (prévisions légèrement relevées) et répète qu'elle peut intervenir sur le marché des changes. Le franc a quand même baissé : USDCHF est passé d'environ 0,853 à 0,858 (+0,5 %), surtout parce que l'écart de taux avec les États-Unis s'est creusé la veille. Réaction rapportée surtout par des sites spécialisés.",
+     "verdict": "moitie",
+     "explication": "Le statu quo était juste. Mais j'avais prévu « peu de réaction » : le franc a baissé de 0,5 %. Le message plus attentif à l'inflation, qui aurait dû le soutenir, a compté moins que la hausse de la Fed de la veille."
     },
     {
      "date": "10 déc.",
@@ -4622,10 +4848,288 @@ window.JOURNAL_DATA = {
        "effet": "Le dollar baisse. Mauvais pour USDCHF."
       }
      ],
-     "pour_toi": "Troisième test de l'idée USDCHF."
+     "pour_toi": "Troisième test de l'idée USDCHF.",
+     "resultat": "Hors énergie et alimentation : +0,2 % sur le mois (2,9 % sur un an), comme attendu. Chiffre total : -0,1 % sur le mois grâce à l'essence (-8,6 %), 3,7 % sur un an. Le dollar a hésité puis s'est un peu renforcé.",
+     "verdict": "juste",
+     "explication": "Le chiffre est sorti exactement au consensus (+0,2 %) et la réaction a été modeste, comme prévu par la ligne du milieu."
     }
    ],
    "id": "2026-12-07"
+  },
+  {
+   "semaine": "2026-12-14",
+   "titre": "Semaine du 14 au 18 décembre 2026",
+   "mis_a_jour": "2026-12-14",
+   "note": "Dernière grosse semaine de l'année : Banque d'Angleterre, BCE et banque de Norvège le 17, Banque du Japon le 18. Avis écrits le 14 décembre, avant toutes ces annonces. Plusieurs consensus ne se trouvent pas dans deux sources : dans ce cas, seulement le sens du risque. Heures d'Abidjan (GMT).",
+   "annonces": [
+    {
+     "date": "14 déc.",
+     "heure": "13h30",
+     "evenement": "Inflation canadienne de novembre",
+     "devises": "CAD",
+     "attendu": "les sources ne concordent pas (une seule donne un chiffre, pour l'inflation de fond) : pas de consensus fiable",
+     "precedent": "3,1 % en octobre",
+     "avis": "La Banque du Canada vient d'annoncer une pause. Une inflation encore haute la ferait douter de cette pause ; une inflation en baisse la confirmerait.",
+     "prevision": "Inflation stable ou en légère baisse, peu d'effet durable sur le dollar canadien.",
+     "probabilite": 55,
+     "confiance": "faible",
+     "scenarios": [
+      {
+       "si": "Nettement plus haute qu'en octobre",
+       "effet": "Le dollar canadien monte : la pause de la banque est remise en question."
+      },
+      {
+       "si": "Proche d'octobre",
+       "effet": "Peu de réaction."
+      },
+      {
+       "si": "Nettement plus basse",
+       "effet": "Le dollar canadien baisse un peu."
+      }
+     ],
+     "pour_toi": "Aucune idée en cours sur le dollar canadien."
+    },
+    {
+     "date": "15 déc.",
+     "heure": "07h00",
+     "evenement": "Emploi britannique",
+     "devises": "GBP",
+     "attendu": "pas de consensus vérifié dans deux sources",
+     "precedent": "chômage en baisse le mois dernier",
+     "avis": "La Banque d'Angleterre décide deux jours plus tard. Un chômage qui remonte rendrait sa hausse moins sûre.",
+     "prevision": "Pas de changement net : la hausse de jeudi reste le scénario principal.",
+     "probabilite": 55,
+     "confiance": "faible",
+     "scenarios": [
+      {
+       "si": "Chômage en baisse et salaires solides",
+       "effet": "La livre monte un peu."
+      },
+      {
+       "si": "Proche du mois dernier",
+       "effet": "Peu de réaction."
+      },
+      {
+       "si": "Chômage en hausse",
+       "effet": "La livre baisse."
+      }
+     ],
+     "pour_toi": "Concerne l'idée GBPNOK."
+    },
+    {
+     "date": "16 déc.",
+     "heure": "07h00",
+     "evenement": "Inflation britannique de novembre",
+     "devises": "GBP",
+     "attendu": "les sources divergent : 3,6 %, 3,7 % ou 3,9 % (précédent 3,6 %). Pas de seuils chiffrés (leçon 8)",
+     "precedent": "3,6 % en octobre",
+     "avis": "La plupart des économistes attendent une hausse de l'inflation. Le dernier chiffre avant la décision de jeudi.",
+     "prevision": "Inflation en hausse, ce qui garde la hausse de taux de jeudi probable.",
+     "probabilite": 60,
+     "confiance": "faible",
+     "scenarios": [
+      {
+       "si": "Nettement au-dessus de 3,6 %",
+       "effet": "La livre monte : la hausse de jeudi devient presque certaine."
+      },
+      {
+       "si": "Autour de 3,6 %",
+       "effet": "Peu de réaction."
+      },
+      {
+       "si": "Sous 3,6 %",
+       "effet": "La livre baisse : la hausse de jeudi devient incertaine."
+      }
+     ],
+     "pour_toi": "Concerne l'idée GBPNOK."
+    },
+    {
+     "date": "16 déc.",
+     "heure": "08h30",
+     "evenement": "Banque de Suède",
+     "devises": "SEK",
+     "attendu": "statu quo à 2,00 % (Nordea, et la plupart des analystes)",
+     "precedent": "hausse à 2,00 % le 4 novembre",
+     "avis": "L'inflation monte (1,9 %) mais l'inflation sans l'énergie reste très faible (0,2 %) : la banque devrait attendre février.",
+     "prevision": "Statu quo, avec une porte ouverte à une hausse en 2027.",
+     "probabilite": 70,
+     "confiance": "moyenne",
+     "scenarios": [
+      {
+       "si": "Hausse surprise",
+       "effet": "La couronne suédoise monte nettement."
+      },
+      {
+       "si": "Statu quo et hausse annoncée pour début 2027",
+       "effet": "La couronne suédoise monte un peu."
+      },
+      {
+       "si": "Statu quo et message partagé (le consensus)",
+       "effet": "Peu de réaction."
+      },
+      {
+       "si": "Statu quo et fin des hausses",
+       "effet": "La couronne suédoise baisse."
+      }
+     ],
+     "pour_toi": "Aucune idée en cours sur la couronne suédoise."
+    },
+    {
+     "date": "17 déc.",
+     "heure": "00h30",
+     "evenement": "Emploi australien de novembre",
+     "devises": "AUD",
+     "attendu": "pas de consensus vérifié dans deux sources",
+     "precedent": "chômage à 4,9 % en octobre (4,7 % attendu)",
+     "avis": "Après une forte hausse du chômage, un léger retour en arrière est fréquent (leçon 9).",
+     "prevision": "Chômage stable ou un peu plus bas.",
+     "probabilite": 55,
+     "confiance": "faible",
+     "scenarios": [
+      {
+       "si": "Chômage en baisse nette",
+       "effet": "Le dollar australien monte."
+      },
+      {
+       "si": "Proche de 4,9 %",
+       "effet": "Peu de réaction."
+      },
+      {
+       "si": "Chômage au-dessus de 5 %",
+       "effet": "Le dollar australien baisse."
+      }
+     ],
+     "pour_toi": "Aucune idée en cours sur le dollar australien."
+    },
+    {
+     "date": "17 déc.",
+     "heure": "09h00",
+     "evenement": "Banque de Norvège",
+     "devises": "NOK",
+     "attendu": "statu quo à 4,50 % (Citi et le marché)",
+     "precedent": "statu quo à 4,50 %",
+     "avis": "L'inflation de fond est sortie un peu plus haute que prévu (3,0 %), mais le pétrole baisse : la banque devrait attendre, en gardant la porte ouverte à une hausse.",
+     "prevision": "Statu quo, message prudent.",
+     "probabilite": 75,
+     "confiance": "moyenne",
+     "scenarios": [
+      {
+       "si": "Hausse surprise",
+       "effet": "La couronne norvégienne monte nettement. Mauvais pour GBPNOK."
+      },
+      {
+       "si": "Statu quo et hausse évoquée pour 2027",
+       "effet": "La couronne norvégienne monte un peu. Mauvais pour GBPNOK."
+      },
+      {
+       "si": "Statu quo et message partagé (le consensus)",
+       "effet": "Peu de réaction."
+      },
+      {
+       "si": "Statu quo et baisse évoquée pour 2027",
+       "effet": "La couronne norvégienne baisse. Bon pour GBPNOK."
+      }
+     ],
+     "pour_toi": "Concerne directement l'idée GBPNOK."
+    },
+    {
+     "date": "17 déc.",
+     "heure": "12h00",
+     "evenement": "Banque d'Angleterre",
+     "devises": "GBP",
+     "attendu": "hausse de 4,00 % à 4,25 % (environ 86 à 90 % selon les marchés ; économistes partagés, petite majorité pour la hausse)",
+     "precedent": "statu quo à 4,00 %",
+     "dans_le_prix": "la hausse est en grande partie dans les prix",
+     "avis": "La croissance est nulle en octobre, mais l'inflation reste élevée : quand l'inflation est haute, les banques centrales penchent vers la fermeté (leçon 2). Le vote sera serré (6 contre 3, voire 5 contre 4).",
+     "prevision": "Hausse à 4,25 % avec un vote serré et un message prudent pour la suite.",
+     "probabilite": 70,
+     "confiance": "moyenne",
+     "scenarios": [
+      {
+       "si": "Hausse et d'autres hausses annoncées",
+       "effet": "La livre monte. Bon pour GBPNOK."
+      },
+      {
+       "si": "Hausse avec message partagé (le consensus)",
+       "effet": "Peu de réaction."
+      },
+      {
+       "si": "Hausse puis signal de pause",
+       "effet": "La livre baisse (leçon 5). Mauvais pour GBPNOK."
+      },
+      {
+       "si": "Pas de hausse",
+       "effet": "Forte baisse de la livre. Mauvais pour GBPNOK."
+      }
+     ],
+     "pour_toi": "Le rendez-vous clé de l'idée GBPNOK."
+    },
+    {
+     "date": "17 déc.",
+     "heure": "13h15",
+     "evenement": "BCE (conférence de presse à 13h45)",
+     "devises": "EUR",
+     "attendu": "hausse du taux de dépôt de 2,50 % à 2,75 % (MUFG, MarketPulse, Morningstar)",
+     "precedent": "hausse en octobre",
+     "dans_le_prix": "la hausse est dans les prix depuis plusieurs semaines",
+     "avis": "La hausse aura lieu. L'inflation a ralenti (3,7 %) : la BCE pourrait dire que c'est la dernière, ce qui pèserait sur l'euro.",
+     "prevision": "Hausse à 2,75 %, sans promesse pour la suite.",
+     "probabilite": 65,
+     "confiance": "moyenne",
+     "scenarios": [
+      {
+       "si": "Hausse et autre hausse annoncée pour mars",
+       "effet": "L'euro monte."
+      },
+      {
+       "si": "Hausse sans promesse (le consensus)",
+       "effet": "Peu de réaction."
+      },
+      {
+       "si": "Hausse puis signal de pause",
+       "effet": "L'euro baisse."
+      },
+      {
+       "si": "Pas de hausse",
+       "effet": "Forte baisse de l'euro."
+      }
+     ],
+     "pour_toi": "Aucune idée en cours sur l'euro."
+    },
+    {
+     "date": "18 déc.",
+     "heure": "matinée (pas d'heure fixe)",
+     "evenement": "Banque du Japon",
+     "devises": "JPY",
+     "attendu": "hausse de 1,25 % à 1,50 % (les 70 économistes du sondage Reuters)",
+     "precedent": "hausse en octobre",
+     "dans_le_prix": "la hausse est presque entièrement dans les prix",
+     "avis": "La hausse est quasi annoncée par le gouverneur. Ce qui comptera : promet-il d'autres hausses ? Avec le dollar au-dessus de 161 yens, le Japon peut aussi intervenir.",
+     "prevision": "Hausse à 1,50 % avec un message prudent : peu de réaction, le yen reste faible.",
+     "probabilite": 60,
+     "confiance": "faible",
+     "scenarios": [
+      {
+       "si": "Hausse et autre hausse évoquée pour début 2027",
+       "effet": "Le yen monte nettement."
+      },
+      {
+       "si": "Hausse avec message partagé (le consensus)",
+       "effet": "Peu de réaction."
+      },
+      {
+       "si": "Hausse puis signal de pause",
+       "effet": "Le yen baisse, risque d'intervention du Japon."
+      },
+      {
+       "si": "Pas de hausse",
+       "effet": "Forte baisse du yen, intervention probable."
+      }
+     ],
+     "pour_toi": "Aucune idée en cours sur le yen. Attention : une intervention ferait bouger toutes les paires en yen."
+    }
+   ],
+   "id": "2026-12-14"
   }
  ]
 };
