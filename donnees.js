@@ -4887,7 +4887,8 @@ window.JOURNAL_DATA = {
        "effet": "Le dollar canadien baisse un peu."
       }
      ],
-     "pour_toi": "Aucune idée en cours sur le dollar canadien."
+     "pour_toi": "Aucune idée en cours sur le dollar canadien.",
+     "resultat": "2,4 % sur un an (3,1 % en octobre ; 2,6 % attendu selon le sondage Reuters), -0,6 % sur le mois, la plus forte baisse depuis près de quatre ans, à cause de l'essence. Inflation de fond : médiane stable à 2,0 %, moyenne tronquée à 1,7 %. Avant le chiffre, le dollar canadien était proche de son plus bas depuis 21 mois. Réaction après le chiffre : à confirmer, verdict ajouté au prochain point."
     },
     {
      "date": "15 déc.",
